@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>श्री वैदिक अनुष्ठान केंद्र</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">🪔</div>
+        <h1>श्री वैदिक अनुष्ठान केंद्र</h1>
+        <p class="subtitle">आचार्य श्री ओ.एम. एस. पांडे</p>
+        
+        <div class="top-buttons">
+            <a href="https://instagram.com" class="social-btn insta"><i class="fab fa-instagram"></i> Instagram</a>
+            <a href="https://wa.me/917718990900" class="social-btn wa"><i class="fab fa-whatsapp"></i> WhatsApp</a>
+            <a href="tel:+917718990900" class="social-btn call"><i class="fas fa-phone-alt"></i> Call Now</a>
+        </div>
+    </header>
+
+    <div class="hero">
+        <h2>सभी प्रकार के धार्मिक कार्य एवं पूजा-पाठ</h2>
+    </div>
+
+    <h2 class="section-title">✨ मुख्य पूजा एवं अनुष्ठान दर सूची ✨</h2>
+    
+    <div class="container">
+        
+        <div class="card">
+            <h3>श्री सत्यनारायण कथा</h3>
+            <div class="price">₹ 2,100/-</div>
+            <button class="book-btn" onclick="bookPooja('श्री सत्यनारायण कथा')">बुक करें</button>
+        </div>
+
+        <div class="card">
+            <h3>गृह प्रवेश एवं वास्तु शांति</h3>
+            <div class="price">₹ 5,100/-</div>
+            <button class="book-btn" onclick="bookPooja('गृह प्रवेश एवं वास्तु शांति')">बुक करें</button>
+        </div>
+
+        <div class="card">
+            <h3>शिव रुद्राभिषेक</h3>
+            <div class="price">₹ 3,500/-</div>
+            <button class="book-btn" onclick="bookPooja('शिव रुद्राभिषेक')">बुक करें</button>
+        </div>
+
+        <div class="card">
+            <h3>महामृत्युंजय जाप</h3>
+            <div class="price">₹ 11,000/-</div>
+            <button class="book-btn" onclick="bookPooja('महामृत्युंजय जाप')">बुक करें</button>
+        </div>
+
+        <div class="card">
+            <h3>कालसर्प दोष निवारण</h3>
+            <div class="price">₹ 4,500/-</div>
+            <button class="book-btn" onclick="bookPooja('कालसर्प दोष निवारण')">बुक करें</button>
+        </div>
+
+        <div class="card">
+            <h3>नवग्रह शांति पूजा</h3>
+            <div class="price">₹ 3,100/-</div>
+            <button class="book-btn" onclick="bookPooja('नवग्रह शांति पूजा')">बुक करें</button>
+        </div>
+
+        <div class="card">
+            <h3>सुंदरकांड / हनुमान चालीसा पाठ</h3>
+            <div class="price">₹ 2,500/-</div>
+            <button class="book-btn" onclick="bookPooja('सुंदरकांड पाठ')">बुक करें</button>
+        </div>
+
+        <div class="card">
+            <h3>विवाह एवं सगाई संस्कार</h3>
+            <div class="price">₹ 11,000/-</div>
+            <button class="book-btn" onclick="bookPooja('विवाह संस्कार')">बुक करें</button>
+        </div>
+
+        <div class="card">
+            <h3>लक्ष्मी-गणेश पूजन एवं हवन</h3>
+            <div class="price">₹ 3,100/-</div>
+            <button class="book-btn" onclick="bookPooja('लक्ष्मी-गणेश पूजन')">बुक करें</button>
+        </div>
+
+        <div class="card">
+            <h3>मुंडन एवं नामकरण संस्कार</h3>
+            <div class="price">₹ 2,100/-</div>
+            <button class="book-btn" onclick="bookPooja('मुंडन एवं नामकरण संस्कार')">बुक करें</button>
+        </div>
+
+    </div>
+
+    <footer>
+        <p><i class="fas fa-envelope"></i> ईमेल: <a href="mailto:abhinavpanditji108@gmail.com" style="color: #00ffcc; text-decoration: none;">abhinavpanditji108@gmail.com</a></p>
+        <p><i class="fas fa-phone-alt"></i> संपर्क करें: +91 77189 90900 | स्थान: मुंबई एवं आसपास के क्षेत्र</p>
+        <p>© 2026 वैदिक अनुष्ठान. सर्वाधिकार सुरक्षित।</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>/* बॉडी और डार्क प्रीमियम बैकग्राउंड */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #1f0000, #380000, #140000);
+    color: #fff;
+    text-align: center;
+}
+
+/* हेडर */
+header {
+    background: rgba(0, 0, 0, 0.7);
+    padding: 20px 10px;
+    border-bottom: 3px solid #ffcc00;
+    box-shadow: 0 4px 20px rgba(255, 204, 0, 0.4);
+}
+
+.logo {
+    font-size: 45px;
+    margin: 0;
+    text-shadow: 0 0 12px #ffcc00;
+}
+
+h1 {
+    color: #ffcc00;
+    margin: 5px 0;
+    font-size: 26px;
+    text-shadow: 0 0 10px #ff4500;
+}
+
+.subtitle {
+    color: #ffe680;
+    font-size: 15px;
+    margin-top: 0;
+}
+
+/* टॉप बटन्स (Insta, WA, Call) */
+.top-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-top: 15px;
+}
+
+.social-btn {
+    padding: 10px 16px;
+    border-radius: 25px;
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    font-size: 14px;
+    transition: 0.3s;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.insta {
+    background: linear-gradient(45deg, #f09433, #e6683c, #dc2743, #cc2366, #bc1888);
+    box-shadow: 0 0 12px rgba(220, 39, 67, 0.8);
+}
+
+.wa {
+    background: #25d366;
+    box-shadow: 0 0 12px rgba(37, 211, 102, 0.8);
+}
+
+.call {
+    background: #007bff;
+    box-shadow: 0 0 12px rgba(0, 123, 255, 0.8);
+}
+
+.social-btn:hover {
+    transform: scale(1.08);
+}
+
+/* हीरो सेक्शन */
+.hero {
+    background: rgba(255, 255, 255, 0.05);
+    margin: 20px 15px;
+    padding: 10px;
+    border-radius: 12px;
+    border: 1px solid rgba(255, 204, 0, 0.3);
+}
+
+.section-title {
+    color: #ffcc00;
+    font-size: 22px;
+    margin: 25px 0 15px;
+    text-shadow: 0 0 8px #ff8c00;
+}
+
+/* पूजा लिस्ट कार्ड्स */
+.container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    padding: 15px;
+}
+
+.card {
+    background: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(255, 204, 0, 0.3);
+    border-radius: 15px;
+    width: 260px;
+    padding: 20px;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.6);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-6px);
+    border-color: #ffcc00;
+    box-shadow: 0 0 20px rgba(255, 204, 0, 0.5);
+}
+
+.card h3 {
+    color: #ffcc00;
+    margin: 0 0 10px;
+    font-size: 20px;
+}
+
+/* दाम (Price) स्टाइल */
+.price {
+    font-size: 22px;
+    font-weight: bold;
+    color: #00ffcc;
+    margin: 15px 0;
+    text-shadow: 0 0 8px #00ffcc;
+}
+
+/* ग्लोइंग बटन */
+.book-btn {
+    background: linear-gradient(45deg, #ff4500, #ff8c00);
+    color: #fff;
+    padding: 10px 25px;
+    font-size: 15px;
+    font-weight: bold;
+    border-radius: 25px;
+    border: none;
+    box-shadow: 0 0 12px #ff4500, 0 0 20px #ff8c00;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.book-btn:hover {
+    transform: scale(1.08);
+    box-shadow: 0 0 20px #ff4500, 0 0 35px #ffcc00;
+}
+
+/* फुटर */
+footer {
+    background: #0a0000;
+    padding: 20px 15px;
+    margin-top: 30px;
+    font-size: 14px;
+    color: #aaa;
+    border-top: 1px solid #ffcc00;
+}
+
+footer p {
+    margin: 8px 0;
+}function bookPooja(poojaName) {
+    var phoneNumber = "917718990900";
+    var message = "नमस्ते आचार्य जी, मुझे " + poojaName + " की बुकिंग के बारे में जानकारी चाहिए।";
+    var url = "https://wa.me/" + phoneNumber + "?text=" + encodeURIComponent(message);
+    
+    window.open(url, '_blank');
+}
